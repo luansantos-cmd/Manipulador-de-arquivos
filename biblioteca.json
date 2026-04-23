@@ -1,0 +1,13 @@
+
+[
+    {
+        "isbn": "6846486",
+        "titulo": "God of War: Valhalla",
+        "empresa": "Santa Monica Studio",
+        "genero": "Acao",
+        "ano_lancamento": 2021,
+        "tempodejogo": 360,
+        "status": "disponivel",
+        "plataforma": "PS"
+    }
+]
